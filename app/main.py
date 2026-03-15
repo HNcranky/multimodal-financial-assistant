@@ -29,5 +29,8 @@ async def get_item(item_id: int):
     else:
         raise HTTPException(status_code = 404, detail="Item not found")
 
+@app.get("/ping")
+async def ping():
+    return {"status": "ok"}
 
 # app.include_router(api_router, prefix="/api/v1")

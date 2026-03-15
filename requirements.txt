@@ -4,3 +4,5 @@ pydantic-settings
 python-dotenv
 uvicorn
 pydantic
+alembic
+psycopg2-binary
