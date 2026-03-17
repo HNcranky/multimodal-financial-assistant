@@ -6,3 +6,9 @@ uvicorn
 pydantic
 alembic
 psycopg2-binary
+opencv-python
+langchain
+langgraph
+langchain-core
+langchain-community
+langchain-ollama
